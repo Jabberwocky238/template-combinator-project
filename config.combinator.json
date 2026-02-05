@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "uid": "ivory7195299"
+  },
+  "kv": [
+    {
+      "enabled": true,
+      "id": "ce6189b9ad630d7a",
+      "url": "memory://"
+    }
+  ],
+  "rdb": [
+    {
+      "enabled": true,
+      "id": "95c498476fe4f827",
+      "url": "sqlite://:memory:"
+    }
+  ]
+}
